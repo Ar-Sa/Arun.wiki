@@ -1,8 +1,3 @@
-Below are few more Powershell best practices :- 
-ps-click on links for more detail about each topic. 
-
-
-
 ### Below are few more PS best practices :- 
 
 _ps-click on links for more detail about each topic._
