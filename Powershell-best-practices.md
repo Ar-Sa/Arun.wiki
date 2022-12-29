@@ -1,4 +1,4 @@
-### Below are few more PS best practices :- 
+### PowerShell best practices :- 
 
 _ps-click on links for more detail about each topic._
 
